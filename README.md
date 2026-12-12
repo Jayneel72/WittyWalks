@@ -1,3 +1,3 @@
-# WittyWalk — reconstructed V7 with EmailJS
+# WittyWalk — reconstructed V8 with EmailJS
 
 This is a reconstruction, not the original V7 archive. Open the extracted folder in VS Code. Run `python -m http.server 5500` and open http://localhost:5500. Copy your existing EmailJS public key, service ID and template ID into email-config.js. The template parameters match the previous WittyWalk template. Set the recipient to your own email in EmailJS, and Reply To to {{email}}. Configure origin restrictions and spam protection before launch. Test actual delivery. The honeypot is basic client-side protection only. No backend or database. The product image is an illustrative concept, not a validated product. Update robots.txt and add a sitemap once the domain is finalized. The privacy notice is preliminary. No video. Sticky scrolling is enabled on larger screens and disabled on smaller screens or reduced-motion settings.
