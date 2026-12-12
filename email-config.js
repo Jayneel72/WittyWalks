@@ -1,5 +1,5 @@
 const EMAIL_CONFIG = {
-  SERVICE_ID: "service_1reni8o",
-  TEMPLATE_ID: "template_fc3o1yn",
-  PUBLIC_KEY: "RDbRxWgkv76cv7lRN",
+  SERVICE_ID: "service_osg9zd6",
+  TEMPLATE_ID: "template_7hgh949",
+  PUBLIC_KEY: "aTI3831PfEFpfA3Jx",
 };
